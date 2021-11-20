@@ -4,7 +4,10 @@ I'll write here about
 - Use s3fs on Humhub
 - Setup Cloudfront & signed URL
 - Redirect access for upload files on Humhub, using Nginx rewrite
+  - Example: [nginx_humhub.conf](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/nginx_humhub.conf)
 - Write redirector that checks your session & privileges, then redirects with signed-url
+  - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
+  - Place `r.php` on same directory with `/path/to/humhub/index.php`
 
 Earlier experiments: https://gist.github.com/ozero/beb89fc6a462320dc60de3ff64006c9d
 
