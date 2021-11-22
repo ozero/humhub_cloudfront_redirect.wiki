@@ -21,6 +21,7 @@ Using AWS S3 & Cloudfront, fuse & s3fs, Nginx.
 - Write redirector that checks your `$_SESSSION` & privileges, then redirects with signed-url
   - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
   - Place `r.php` on same directory with `/path/to/humhub/index.php`
+  - (I'll write about inside of `r.php`... )
 
 ### Less pain on file download.
 
