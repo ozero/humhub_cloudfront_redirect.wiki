@@ -1,7 +1,7 @@
 I'll write here about
 
 - Mounting S3 Using s3fs
-- Use s3fs on Humhub
+- Use s3fs on `/path/to/Humhub/uploads`
 - Setup Cloudfront & signed URL
 - Redirect access for uploaded files on Humhub, using Nginx rewrite
   - Example: [nginx_humhub.conf](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/nginx_conf/nginx_humhub.conf)
