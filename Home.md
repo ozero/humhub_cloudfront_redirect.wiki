@@ -7,14 +7,14 @@ Using AWS S3 & Cloudfront, fuse & s3fs, Nginx.
 
 ## Overview:
 
-Get unlimited storage:
+### Get unlimited storage:
 
 - Mounting S3 Using s3fs
   - Example: [fstab.txt](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/etc_fstab/fstab.txt)
 - Use s3fs on `/path/to/humhub/uploads`
   - backup your original `uploads` , then swap it using `ln -s /path/to/mountpoint /path/to/humhub/uploads`
 
-Get unlimited storage (with security):
+### Get unlimited bandwidth (with security):
 
 - Redirect access for uploaded files on Humhub, using Nginx rewrite
   - Example: [nginx_humhub.conf](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/etc_nginx_conf/nginx_humhub.conf)
@@ -22,7 +22,7 @@ Get unlimited storage (with security):
   - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
   - Place `r.php` on same directory with `/path/to/humhub/index.php`
 
-Less pain on file download.
+### Less pain on file download.
 
 - JS to add `&filename=` on `href` attribute, for passing original filename into CloudFront functions
   - Example [views_layouts/head.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/views_layouts/head.php)
