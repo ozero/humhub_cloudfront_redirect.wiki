@@ -17,8 +17,8 @@ Detail: [[Get unlimited storage|Get-unlimited-storage]]
 
 Securing contents with [Signed-url](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls.html).
 
-- Use s3fs on `/path/to/humhub/assets`, `/path/to/humhub/static`
-- Use s3fs on `/path/to/humhub/themes`
+- Use s3fs on `assets`, `static` & `themes`
+- Secure `/uploads/files/*` on Cloudfront with `Behaviors` setting
 - Redirect access for uploaded files on Humhub into CDN, using Nginx rewrite
   - Example: [nginx_humhub.conf](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/etc_nginx_conf/nginx_humhub.conf)
   - Assume your Humhub using [Pretty URLs](https://docs.humhub.org/docs/admin/installation/#pretty-urls)
