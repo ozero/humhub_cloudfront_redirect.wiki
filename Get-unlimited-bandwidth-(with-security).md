@@ -56,7 +56,7 @@ Open Cloudfront and secure `/uploads/files/*` on your distribution with `Behavio
   - `Restrict viewer access` with `Yes`, `Trusted key groups (recommended)`
   - Specify the public key you've uploaded.
 
-Then
+Then all access to `/uploads/file/*` are required the signed-url.
 
 ### Write redirector that checks your `$_SESSSION` & privileges, then redirects with signed-url
 
