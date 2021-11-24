@@ -1,9 +1,6 @@
+Equip unlimited storage & bandwidth with Humhub instance, using AWS S3 & Cloudfront, fuse & s3fs, Nginx.
 
-# Equip unlimited storage & bandwidth with Humhub instance
-
-Using AWS S3 & Cloudfront, fuse & s3fs, Nginx.
-
-...without modifying Humhub (almost) !
+...without modifying Humhub (almost) ! Here's the steps & files that you'll need.
 
 ## Overview:
 
