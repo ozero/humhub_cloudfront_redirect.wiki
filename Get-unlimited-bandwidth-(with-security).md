@@ -4,6 +4,8 @@ Let's offload the static bandwidth to Cloudfront.
 
 I decided to use signed-url.
 
+- https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls.html
+
 ### Use s3fs on assets & static
 
 - backup your original `assets`
