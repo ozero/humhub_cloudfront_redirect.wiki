@@ -53,7 +53,7 @@ Open Cloudfront and secure `/uploads/files/*` on your distribution with `Behavio
 - Set up keys on `Key management: Public keys`
 - On the distribution, open tab `Behaviors`, then create Behavior
   - Set Path pattern as `/uploads/file/*`
-  - Allow `GET, HEAD, OPTIONS` header
+  - Allow `GET, HEAD, OPTIONS` header (Allows CORS preflight)
   - `Restrict viewer access` with `Yes`, `Trusted key groups (recommended)`
   - Specify the public key you've uploaded.
 
