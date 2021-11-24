@@ -43,7 +43,12 @@ I decided not to customize Humhub. And using Nginx rewrite to wrap its behavior.
 This redirector parse `$_GET` param from Nginx, then generate signed (& short-living) url, then forward.
 
 - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
+- Set up your public & private key pair
+  - Open Cloudfront, Set up keys on `Key management: Public keys`, use it for signed-url
+  - Place private key on your humhub server. Redirector uses the key to sign.
 - Place `r.php` on same directory with `/path/to/humhub/index.php`
+- Add setting `params=>cdn_redirect=>[]` on `/path/to/humhub/protected/config/common.php`
+  - Example is written inside of `r.php`
 - (I'll write about inside of `r.php`... )
 
 
