@@ -23,7 +23,9 @@ Let's offload storage usage to s3.
 
 Your access goes through Symlink `/path/to/humhub/uploads` -> mountpoint `/path/to/mountpoint/uploads` -(s3fs)-> s3
 
-...And, your traffic caused by `/path/to/humhub/uploads` still consumes bandwidth of your hosting. Let's move them on CDN.
+...And, your traffic caused by `/path/to/humhub/uploads` still consumes bandwidth of your hosting.
+
+Let's move them on CDN.
 
 Next: [[Get unlimited bandwidth (with security)|Get-unlimited-bandwidth-(with-security)]]
 
