@@ -31,13 +31,16 @@ repeat this procedure on `/path/to/humhub/static`
 
 ### Redirect access for uploaded files on Humhub, using Nginx rewrite
 
-I decided not to customize Humhub. And using Nginx rewrite.
+I decided not to customize Humhub. And using Nginx rewrite to wrap its behavior.
 
+- Nginx parse your request and call the redirector below, using rewrite.
 - Example: [nginx_humhub.conf](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/etc_nginx_conf/nginx_humhub.conf)
 - Assume your Humhub using (Pretty URLs)[https://docs.humhub.org/docs/admin/installation/#pretty-urls]
 
 
 ### Write redirector that checks your `$_SESSSION` & privileges, then redirects with signed-url
+
+This redirector parse `$_GET` param from Nginx, then generate signed (& short-living) url, then forward.
 
 - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
 - Place `r.php` on same directory with `/path/to/humhub/index.php`
