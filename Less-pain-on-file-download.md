@@ -1,0 +1,6 @@
+- JS to add `&filename=` on `href` attribute, for passing original filename into CloudFront functions
+  - Example [views_layouts/head.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/views_layouts/head.php)
+  - Place the code in your theme, `views/layouts/head.php`
+- CloudFront functions to add `content-disposition` response header from query string
+  - Example: [filename-viewer-response.js](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/cloudfront_functions/filename-viewer-response.js)
+  - Associate this function for `Viewer response` on behavior of your distribution
