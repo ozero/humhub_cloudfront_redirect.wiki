@@ -1,5 +1,5 @@
 
-## Offload storage usage to s3
+Let's offload storage usage to s3.
 
 ### Mounting S3 Using s3fs
 
