@@ -20,10 +20,10 @@ Detail: [[Get unlimited storage|Get-unlimited-storage]]
 
 - Use s3fs on `/path/to/humhub/assets`, `/path/to/humhub/static`
 - Use s3fs on `/path/to/humhub/themes`
-- Redirect access for uploaded files on Humhub, using Nginx rewrite
+- Redirect access for uploaded files on Humhub into CDN, using Nginx rewrite
   - Example: [nginx_humhub.conf](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/etc_nginx_conf/nginx_humhub.conf)
   - Assume your Humhub using [Pretty URLs](https://docs.humhub.org/docs/admin/installation/#pretty-urls)
-- Write redirector that checks your `$_SESSSION` & privileges, then redirects with signed-url
+- Write redirector that checks your `$_SESSSION` & privileges, then redirects into CDN with signed-url
   - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
   - Place `r.php` on same directory with `/path/to/humhub/index.php`
 
