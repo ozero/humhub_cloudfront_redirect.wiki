@@ -42,7 +42,7 @@ I decided not to customize Humhub. And using Nginx rewrite to wrap its behavior.
 
 ### Set up public & private Key pair & Cloudfront's Behaviors
 
-Assume you've created the Cloudfront distribution of your s3 bucket & done Alternate-domain-names, CORS setting.
+Assume you've created the Cloudfront distribution of your s3 bucket & done Alternate-domain-names setting, CORS related setting.
 
 Set up your public & private key pair
 - Create your key pair with `openssh`
