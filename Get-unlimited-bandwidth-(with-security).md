@@ -40,11 +40,12 @@ I decided not to customize Humhub. And using Nginx rewrite to wrap its behavior.
 - Assume your Humhub using [Pretty URLs](https://docs.humhub.org/docs/admin/installation/#pretty-urls)
 
 
-### Set up public & private Key pair & Cloudfront's Behaviors
+### Secure `/uploads/files/*` on Cloudfront
 
 Assume you've created the Cloudfront distribution of your s3 bucket & done Alternate-domain-names setting, CORS related setting.
 
 Set up your public & private key pair
+
 - Create your key pair with `openssh`
 
 Open Cloudfront and secure `/uploads/files/*` on your distribution with `Behaviors` setting
