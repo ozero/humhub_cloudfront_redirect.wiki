@@ -40,14 +40,30 @@ I decided not to customize Humhub. And using Nginx rewrite to wrap its behavior.
 - Assume your Humhub using [Pretty URLs](https://docs.humhub.org/docs/admin/installation/#pretty-urls)
 
 
+### Set up public & private Key pair & Cloudfront's Behaviors
+
+Assume you've created the Cloudfront distribution of your s3 bucket & done Alternate-domain-names, CORS setting.
+
+Set up your public & private key pair
+- Create your key pair with `openssh`
+
+Open Cloudfront and secure `/uploads/files/*` on your distribution with `Behaviors` setting
+
+- Set up keys on `Key management: Public keys`
+- On the distribution, open tab `Behaviors`, then create Behavior
+  - Set Path pattern as `/YOUR-S3-PATH/uploads/file/*`
+  - Allow `GET, HEAD, OPTIONS` header
+  - `Restrict viewer access` with `Yes`, `Trusted key groups (recommended)`
+  - Specify the public key you've uploaded.
+
+Then
+
 ### Write redirector that checks your `$_SESSSION` & privileges, then redirects with signed-url
 
 This redirector parse `$_GET` param from Nginx, then generate signed (& short-living) url, then forward.
 
 - Example: [r.php](https://github.com/ozero/humhub_cloudfront_redirect/blob/main/r.php)
-- Set up your public & private key pair
-  - Open Cloudfront, Set up keys on `Key management: Public keys`, use it for signed-url
-  - Place private key on your humhub server. Redirector uses the key to sign.
+- Place private key on your humhub server. Redirector uses the key to sign.
 - Place `r.php` on same directory with `/path/to/humhub/index.php`
 - Add setting `params=>cdn_redirect=>[]` on `/path/to/humhub/protected/config/common.php`
   - Example is written inside of `r.php`
