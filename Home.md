@@ -1,4 +1,4 @@
-Equip unlimited storage & bandwidth with Humhub instance, using AWS S3 & Cloudfront, fuse & s3fs, Nginx.
+Equip unlimited storage & bandwidth with Humhub instance, using AWS S3 & Cloudfront ([Signed-url](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls.html)) , fuse & s3fs, Nginx.
 
 ...without modifying Humhub (almost) ! Here's the steps & files that you'll need.
 
@@ -14,6 +14,8 @@ Equip unlimited storage & bandwidth with Humhub instance, using AWS S3 & Cloudfr
 Detail: [[Get unlimited storage|Get-unlimited-storage]]
 
 ### Get unlimited bandwidth (with security):
+
+Securing contents with [Signed-url](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls.html).
 
 - Use s3fs on `/path/to/humhub/assets`, `/path/to/humhub/static`
 - Use s3fs on `/path/to/humhub/themes`
